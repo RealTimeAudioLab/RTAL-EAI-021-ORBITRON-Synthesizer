@@ -31,11 +31,10 @@ Editable DOCX versions: [User_Manual DE](docs/ORBITRON_User_Manual_DE.docx) · [
 
 ### Sound demo
 
-[![ORBITRON Sound Demo – play MP4](assets/gui/ORBITRON_UNIVERSE.jpg)](assets/media/RTAL_ORBITRON_Sound_Demo_GitHub.mp4)
+https://github.com/user-attachments/assets/9baa6171-b87c-438f-897c-27396ad3d7d6
 
-[**Play / download sound demo (MP4)**](assets/media/RTAL_ORBITRON_Sound_Demo_GitHub.mp4) — 71 seconds, original supplied video and audio. GitHub may open the file view or download instead of playing inline.
 
-## UNIVERSE and first sound
+### Universe
 
 ![ORBITRON UNIVERSE](assets/gui/ORBITRON_UNIVERSE.jpg)
 
