@@ -4,7 +4,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0_FINAL-087E88) ![License](https://img.shields.io/badge/license-GPL--3.0-blue) ![Platform](https://img.shields.io/badge/platform-ESP32--S3-142438)
 
-[Deutsch](README.md) · **English**
+[Deutsch](README_DE.md) · **English**
 
 ![ORBITRON Enclosure](assets/hardware/ORBITRON_Enclosure.jpg)
 
