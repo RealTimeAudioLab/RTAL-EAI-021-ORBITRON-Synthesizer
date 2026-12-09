@@ -4,190 +4,190 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0_FINAL-087E88) ![License](https://img.shields.io/badge/license-GPL--3.0-blue) ![Platform](https://img.shields.io/badge/platform-ESP32--S3-142438)
 
-**Deutsch** · [English](README_EN.md)
+[Deutsch](README.md) · **English**
 
 ![ORBITRON Enclosure](assets/hardware/ORBITRON_Enclosure.jpg)
 
-**Vier Planeten. Acht Generatoren pro Stimme. Ein lebendiger Klangraum.** ORBITRON verbindet orbitale Vektorsynthese mit eigenständiger Touch-Bedienung, editierbaren Wavetables, Pfadaufzeichnung, MIDI-Steuerung und SD-Verwaltung. Die GPLv3-Portierung umfasst umfassende Hardware- und Echtzeitentwicklung.
+**Four planets. Eight generators per voice. An evolving sound space.** ORBITRON combines orbital vector synthesis with a standalone touch interface, editable wavetables, path recording, MIDI control and SD persistence. It is an independent GPLv3 adaptation with extensive hardware and real-time engineering.
 
-[Dokumentationsrevision / Medienupdate](MEDIA_REVISION.md)
+[Documentation and media revision](MEDIA_REVISION.md)
 
-## Downloads und Dokumentation
+## Downloads and documentation
 
-| Paket / Dokument | Format | Inhalt |
+| Package / document | Format | Purpose |
 |---|---|---|
-| [Firmware V1.0.0 FINAL](release/RTAL_ORBITRON_V1_0_0_FINAL.zip) | ZIP | Arduino-Quellcode |
-| [Firmware README DE](firmware/README.md) · [EN](firmware/README_EN.md) | MD | Installation und Referenzkonfiguration |
-| [SD card ZIP](release/RTAL_ORBITRON_SD_CARD_V1_0_0.zip) | ZIP | Optionale WAV-Beispiele, README |
-| [SD card files](sdcard_content/README.md) | MD | Kopierbare Ordnerstruktur und Speicherformate |
-| [Benutzerhandbuch DE](docs/ORBITRON_User_Manual_DE.pdf) | PDF | Bedienung in Deutsch |
-| [User Manual EN](docs/ORBITRON_User_Manual_EN.pdf) | PDF | Bedienung in Englisch |
-| [DSP Architecture DE](docs/ORBITRON_DSP_Architecture_Performance_DE.pdf) | PDF | DSP und Entwicklungsmessungen |
-| [DSP Architecture EN](docs/ORBITRON_DSP_Architecture_Performance_EN.pdf) | PDF | DSP und Entwicklungsmessungen |
-| [MIDI Implementation](docs/ORBITRON_MIDI_Implementation.xlsx) | XLSX | 32 CC-Zeilen und Funktionen, DE/EN |
-| [MIDI Implementation PDF](docs/ORBITRON_MIDI_Implementation.pdf) | PDF | Druckreferenz, DE/EN |
+| [Firmware V1.0.0 FINAL](release/RTAL_ORBITRON_V1_0_0_FINAL.zip) | ZIP | Arduino source code |
+| [Firmware README DE](firmware/README.md) · [EN](firmware/README_EN.md) | MD | Install and reference configuration |
+| [SD card ZIP](release/RTAL_ORBITRON_SD_CARD_V1_0_0.zip) | ZIP | Optional WAV examples, README |
+| [SD card files](sdcard_content/README.md) | MD | Copyable layout and formats |
+| [Benutzerhandbuch DE](docs/ORBITRON_User_Manual_DE.pdf) | PDF | German user manual |
+| [User Manual EN](docs/ORBITRON_User_Manual_EN.pdf) | PDF | English user manual |
+| [DSP Architecture DE](docs/ORBITRON_DSP_Architecture_Performance_DE.pdf) | PDF | DSP and development measurements |
+| [DSP Architecture EN](docs/ORBITRON_DSP_Architecture_Performance_EN.pdf) | PDF | DSP and development measurements |
+| [MIDI Implementation](docs/ORBITRON_MIDI_Implementation.xlsx) | XLSX | 32 CC rows and functions, DE/EN |
+| [MIDI Implementation PDF](docs/ORBITRON_MIDI_Implementation.pdf) | PDF | Printable reference, DE/EN |
 
-Editierbare DOCX-Versionen: [User_Manual DE](docs/ORBITRON_User_Manual_DE.docx) · [User_Manual EN](docs/ORBITRON_User_Manual_EN.docx) · [DSP_Architecture_Performance DE](docs/ORBITRON_DSP_Architecture_Performance_DE.docx) · [DSP_Architecture_Performance EN](docs/ORBITRON_DSP_Architecture_Performance_EN.docx)
+Editable DOCX versions: [User_Manual DE](docs/ORBITRON_User_Manual_DE.docx) · [User_Manual EN](docs/ORBITRON_User_Manual_EN.docx) · [DSP_Architecture_Performance DE](docs/ORBITRON_DSP_Architecture_Performance_DE.docx) · [DSP_Architecture_Performance EN](docs/ORBITRON_DSP_Architecture_Performance_EN.docx)
 
-### Sound-Demo
+### Sound demo
 
 [![ORBITRON Sound Demo – play MP4](assets/gui/ORBITRON_UNIVERSE.jpg)](assets/media/RTAL_ORBITRON_Sound_Demo_GitHub.mp4)
 
-[**Sound-Demo abspielen / herunterladen (MP4)**](assets/media/RTAL_ORBITRON_Sound_Demo_GitHub.mp4) — 71 Sekunden, unveränderte Video- und Audiodatei. GitHub kann die Datei in einer eigenen Ansicht öffnen oder zum Download anbieten.
+[**Play / download sound demo (MP4)**](assets/media/RTAL_ORBITRON_Sound_Demo_GitHub.mp4) — 71 seconds, original supplied video and audio. GitHub may open the file view or download instead of playing inline.
 
-## UNIVERSE und erster Klang
+## UNIVERSE and first sound
 
 ![ORBITRON UNIVERSE](assets/gui/ORBITRON_UNIVERSE.jpg)
 
-*UNIVERSE-Hauptansicht: P000 NEBULA PAD.*
+*UNIVERSE main screen: P000 NEBULA PAD.*
 
-Nach dem Start zeigt UNIVERSE den aktiven Klang, die vier Planeten A–D, Sonne, Mond, Bewegungsbahn und Wellenformfelder. Die Prozentanzeigen spiegeln die Klangbeiträge der Planeten wider; sie sind keine vier unabhängigen Lautstärkefader. Sonne und Mond bewegen sich im Klangraum, während pro Stimme eine eigene Bahn ausgewertet wird. Die grafische Darstellung fokussiert auf den ausgewählten bzw. jüngsten aktiven Klangzustand; sie ist keine vollständige Visualisierung aller Stimmen.
+After startup, UNIVERSE shows the active patch, planets A–D, sun, moon, motion path and waveform panels. Percentages reflect the planets’ contributions, not four independent volume faders. Sun and moon move through the sound space while each voice evaluates its own trajectory. The display focuses on the selected or newest active state; it is not a full visualization of every voice.
 
-Öffne PRESETS, wähle FACTORY und lade P000 NEBULA PAD. Spiele zunächst eine Note, danach einen Akkord aus vier Noten. Halte den Akkord, um die Veränderung des Spektrums und der Stereoposition zu hören. Die Pfeile in UNIVERSE blättern in der aktuell geladenen Bank und überspringen leere USER-Slots. Das Antippen eines Planeten öffnet dessen Editor. AMP ENV, MIDI MAP, ORBIT LAB und LIVE VECTOR sind separate Funktionsseiten.
+Open PRESETS, select FACTORY and load P000 NEBULA PAD. Play one note, then a four-note chord. Hold the chord to hear the evolving spectrum and stereo position. UNIVERSE arrows browse the active bank and skip empty USER slots. Tap a planet to open its editor. AMP ENV, MIDI MAP, ORBIT LAB and LIVE VECTOR are separate function pages.
 
-Grafikqualität passt sich der Audiolast an. Wenn Wellenformen kurz stehen bleiben, ist dies bei hoher Last gewollt. Audio hat Vorrang. Ein Grafikmodus kann nur im Diagnose-Build über 0 ECO, 1 HQ, 2 ULTRA oder 3 AUTO gewählt werden; AUTO ist Standard.
+Graphics quality adapts to audio load. Waveforms may temporarily stop updating under high load; audio has priority. Graphics modes can be selected in a diagnostic build using 0 ECO, 1 HQ, 2 ULTRA or 3 AUTO; AUTO is the default.
 
-## Planeten und Generatoren
+## Planets and generators
 
 | PLANET GEN MIX | PLANET FILTER WT |
 | --- | --- |
 | ![PLANET GEN MIX](assets/gui/PLANET_GEN_MIX.jpg) | ![PLANET FILTER WT](assets/gui/PLANET_FILTER_WT.jpg) |
 
-*GEN / MIX und FILTER / WT.*
+*GEN / MIX and FILTER / WT.*
 
-Wähle A, B, C oder D durch Antippen des großen Planeten oder über die Editor-Auswahl. GEN 1 und GEN 2 bieten A–F (Obertonmuster), N (Rauschen), W1–W8 (Factory-Wavetables) und U1–U8 (User-Wavetables). TUNE legt das Frequenzverhältnis 1, 1/2, 1/3, 1/4 oder 1/5 fest. LEVEL und MUTE steuern den Beitrag des Planeten; die Helligkeit und die Bewegung bestimmen nicht direkt dessen absoluten Pegel.
+Select A, B, C or D by tapping the large planet or using the editor selector. GEN 1 and GEN 2 offer A–F (overtone patterns), N (noise), W1–W8 (factory wavetables) and U1–U8 (user wavetables). TUNE selects ratios 1, 1/2, 1/3, 1/4 or 1/5. LEVEL and MUTE control the planet contribution; display brightness and motion do not directly set absolute level.
 
-| Parameter | Wirkung |
+| Parameter | Effect |
 |---|---|
-| BLEND | 0: G1 allein; negativ: additive Obertonmischung; positiv: gewählter Modulationsmodus. |
-| MODE | AM, PM, PM+AM, PD+AM, RPD+AM; bei Rauschen gelten signalabhängige Sonderpfade. |
+| BLEND | 0: G1 only; negative: additive overtone blend; positive: selected modulation mode. |
+| MODE | AM, PM, PM+AM, PD+AM, RPD+AM; noise uses signal-dependent special paths. |
 | FILTER | LP12, LP24, BP, HP, VOX, OFF. |
-| CUTOFF / RESO / TRACK | Grenzfrequenz, Resonanz und Tonhöhenbezug. Filterkoeffizienten folgen der Orbit-Mischung. |
-| WT POS / WT ORBIT | Grundposition im Frame-Verlauf und positionsabhängige Bewegung mit Vorzeichen. |
+| CUTOFF / RESO / TRACK | Cutoff, resonance and key tracking. Filter coefficients follow the orbit blend. |
+| WT POS / WT ORBIT | Base frame position and signed position-dependent motion. |
 
-Praxis: P010 SPIRO PAD laden; für einen Planeten GEN 1 auf W1 und GEN 2 auf W2 setzen. BLEND um die Mittelstellung verändern, dann MODE wechseln. Setze WT ORBIT 1 zunächst auf 0 und erhöhe es langsam. Der Vergleich zeigt den Unterschied zwischen fester Frame-Position und orbitaler Modulation. Änderungen sind zunächst im Edit-Puffer; zum Erhalt SAVE AS verwenden.
+Try P010 SPIRO PAD: set one planet’s GEN 1 to W1 and GEN 2 to W2. Move BLEND around the midpoint, then switch MODE. Start WT ORBIT 1 at 0 and increase gradually. Compare a static frame with orbital modulation. Edits are initially in the edit buffer; use SAVE AS to keep them.
 
-## WT LAB – Wavetable-Design
+## WT LAB – wavetable design
 
 ![WT LAB](assets/gui/WT_LAB.jpg)
 
-*WT LAB: Bank, Frame und Harmonic Editor.*
+*WT LAB: bank, frame and harmonic editor.*
 
-Die acht Factory-Bänke sind SCAN, PULSE, VOWEL, ORGAN, SYNC, FM, STEPS und WARP. Acht USER-Bänke starten als Kopien der Factory-Bänke, sofern keine gültigen OWT-Dateien geladen wurden. Jede Bank enthält 32 Frames. Der Harmonic Editor bearbeitet die Amplituden der ersten 16 Harmonischen auf zwei Seiten, erhält vorhandene Phasen sowie nicht bearbeitete höhere Anteile. BUILD erzeugt die sechs bandbegrenzten Stufen neu; DISCARD verwirft den Entwurf.
+The eight factory banks are SCAN, PULSE, VOWEL, ORGAN, SYNC, FM, STEPS and WARP. Eight USER banks start as factory copies unless valid OWT files are loaded. Each bank holds 32 frames. The harmonic editor changes the amplitudes of the first 16 harmonics on two pages while preserving existing phases and unedited higher components. BUILD regenerates the six band-limited levels; DISCARD abandons the draft.
 
-Import: Datei mit genau einem vollständigen Zyklus als PCM signed 16-bit mono, 16–4096 Samples (128–1024 empfohlen), in /RTAL_ORBITRON/WAVETABLES/U01.WAV bis U08.WAV ablegen. Gewünschte USER-Bank und Frame wählen; WAV bestätigen. Eine Datei ist ein Frame-Import, keine komplette 32-Frame-Bank. Die nominelle WAV-Samplerate legt nicht die Oszillatorfrequenz fest. Mehrzyklus-, Stereo- und Float-Dateien werden nicht als unterstütztes Format behandelt.
+Import: place a single complete cycle in signed 16-bit mono PCM, 16–4096 samples (128–1024 recommended), at /RTAL_ORBITRON/WAVETABLES/U01.WAV through U08.WAV. Select the USER bank and frame; confirm WAV. One file imports one frame, not an entire 32-frame bank. The WAV sample rate does not set oscillator pitch. Multi-cycle, stereo and float files are not supported formats.
 
-GEN1/GEN2 ASSIGN weist Bank und Frame dem gewählten Planeten zu. COPY → U kopiert eine Factory-Bank; MORPH erzeugt Zwischenframes aus Frame 01 und 32. Für ein eigenes Morph-Paar erst beide Endpunkte bauen, dann MORPH bestätigen. SAVE schreibt die ganze USER-Bank; LOAD lädt sie erneut. Für SD-Operationen Noten loslassen und die Ausklingphase abwarten. Speichere referenzierte geänderte Bänke vor dem Preset. Andere Presets, die dieselbe Bank referenzieren, ändern sich bei späterem Überschreiben der Bank ebenfalls.
+GEN1/GEN2 ASSIGN assigns bank and frame to the selected planet. COPY → U copies a factory bank; MORPH generates intermediate frames from 01 and 32. For a custom morph pair, build both endpoints then confirm MORPH. SAVE writes the whole USER bank; LOAD restores it. Release notes and wait for voice tails before SD operations. Save referenced modified banks before saving patches. Other presets referencing the same bank change when that bank is overwritten.
 
-## ORBIT LAB – Bewegung und Pfade
+## ORBIT LAB – motion and paths
 
 | ORBIT LAB SHAPE | ORBIT LAB RECORDER |
 | --- | --- |
 | ![ORBIT LAB SHAPE](assets/gui/ORBIT_LAB_SHAPE.jpg) | ![ORBIT LAB RECORDER](assets/gui/ORBIT_LAB_RECORDER.jpg) |
 
-*ORBIT LAB: Bahnform und aufgezeichneter Entwurf.*
+*ORBIT LAB: path shape and recorded draft.*
 
-SHAPE stellt FAMILY, WARP, MORPH und geometrische Eigenschaften ein. FAMILY läuft über Lissajous (0), Spiro (31), Star (62), Pulse (93), ADSR (124) mit Übergängen. Lissajous erzeugt periodische Kurven, Spiro Epizyklen, Star radial geformte Bahnen, Pulse einen geglätteten Übergang entlang einer Diagonalen; ADSR bindet die Bewegung an den Notenverlauf. WARP und MORPH wirken je nach Familie unterschiedlich.
+SHAPE sets FAMILY, WARP, MORPH and geometry. FAMILY runs through Lissajous (0), Spiro (31), Star (62), Pulse (93), ADSR (124) with intermediate morphs. Lissajous generates periodic curves, Spiro epicycles, Star radial paths, Pulse a smoothed diagonal transition; ADSR ties motion to note progression. WARP and MORPH have family-dependent effects.
 
-MOTION umfasst Geschwindigkeit, BPM, RESTART, SPIN, Mondabstand/-geschwindigkeit, CONTRAST und WIDTH. O ENV steuert die zeitliche Bahnbewegung für die Hüllkurvenform; AMP ENV regelt separat die Lautstärke. Höherer CONTRAST konzentriert Gewichte auf nahe Planeten; WIDTH beeinflusst die orbitale Stereoposition.
+MOTION covers speed, BPM, RESTART, SPIN, moon distance/speed, CONTRAST and WIDTH. O ENV controls timing along the envelope path; AMP ENV controls loudness separately. Higher CONTRAST concentrates weights near planets; WIDTH affects orbital stereo position.
 
-RECORDER: REC / ARM wählen, eine Linie oder geschlossene Figur mit dem Finger zeichnen, loslassen. Bis etwa fünf Sekunden bzw. 128 Messpunkte werden erfasst; die Aufzeichnung wird auf 128 Pfadpunkte mit Übergang zum Start resampelt. PLAY PATH aktiviert den Entwurf, FORMULA/STOP stellt die Formelbahn wieder her. CLEAR DRAFT löscht nur den Entwurf. Die aktive Bahn wird im Preset gespeichert, nicht die unbestätigte Zeichnung. Geschwindigkeit, BPM, Restart, Contrast und Width bleiben bei aufgezeichneten Pfaden wirksam; reine Formelparameter ersetzen die Aufnahme nicht.
+RECORDER: select REC / ARM, draw a line or closed shape with a finger, then release. Up to about five seconds or 128 samples are captured; the recording is resampled to 128 path points with a transition back to the start. PLAY PATH activates the draft, FORMULA/STOP restores the analytical path. CLEAR DRAFT clears only the draft. The active path, not an unconfirmed drawing, is stored in a preset. Speed, BPM, restart, contrast and width still act on recorded paths; formula-only parameters do not replace the recording.
 
-## LIVE VECTOR und AMP ENV
+## LIVE VECTOR and AMP ENV
 
 | LIVE VECTOR corner | AMP ENV |
 | --- | --- |
 | ![LIVE VECTOR corner](assets/gui/LIVE_VECTOR_corner.jpg) | ![AMP ENV](assets/gui/AMP_ENV.jpg) |
 
-*LIVE VECTOR und AMP ENV.*
+*LIVE VECTOR and AMP ENV.*
 
-In LIVE VECTOR lässt sich die Position während gehaltener Noten verändern. SUN verschiebt die Hauptbahn vor der Mondbewegung; MOON übersteuert die resultierende Mondposition. HOLD speichert die manuelle Position auch nach dem Loslassen. SNAP quantisiert neu eingehende Positionen auf die vier Ecken. BLEND dosiert den manuellen Einfluss; SMOOTH stellt die Glättung ein. RETURN übergibt die Bewegung wieder an die automatische Bahn.
+LIVE VECTOR changes position while notes are held. SUN shifts the primary orbit before moon motion; MOON overrides the resulting moon position. HOLD keeps manual position after release. SNAP quantizes new positions to the four corners. BLEND sets manual influence; SMOOTH adjusts smoothing. RETURN hands motion back to the automatic path.
 
-| Einstellung | Werte / Verhalten |
+| Setting | Values / behavior |
 |---|---|
-| HOLD / SNAP | ON/OFF, SNAP wirkt auf nächste Koordinate. |
-| SMOOTH | 0, 4, 8, 16, 32, 64, 128, 256 ms nominell. |
+| HOLD / SNAP | ON/OFF; SNAP applies to the next coordinate. |
+| SMOOTH | 0, 4, 8, 16, 32, 64, 128, 256 ms nominal. |
 | RETURN TIME | 0 / 50 / 100 / 200 / 400 / 800 / 1600 / 3200 ms |
-| MIDI XY / GATE | CC28/52 setzen X/Y; CC29 ≥64 aktiviert, <64 löst. HOLD wird berücksichtigt. |
+| MIDI XY / GATE | CC28/52 set X/Y; CC29 ≥64 activates, <64 releases. HOLD is respected. |
 
 ![LIVE VECTOR mix](assets/gui/LIVE_VECTOR_mix.jpg)
 
-REC / ARM im LIVE VECTOR zeichnet nur SUN-Bewegungen auf. Anschließend RETURN und in ORBIT LAB PLAY PATH wählen. AMP ENV: Attack baut Lautstärke auf, Decay geht zum Sustain-Pegel, Release klingt nach Note Off aus. A/D/S/R sind 0–127 Parameterwerte, keine direkten Millisekunden. Ein kurzer Attack/Decay erzeugt perkussive Klänge; längerer Attack und Release unterstützen fließende Flächen. MIDI CC118/119/75/76 steuern die vier Parameter. Preset-Laden und All-Off setzen die manuelle Übersteuerung zurück.
+REC / ARM in LIVE VECTOR records SUN motion only. Then choose RETURN and PLAY PATH in ORBIT LAB. AMP ENV: attack builds loudness, decay approaches sustain level, release fades after note-off. A/D/S/R are 0–127 parameter values, not direct milliseconds. Short attack/decay creates percussive sounds; longer attack and release suit flowing pads. MIDI CC118/119/75/76 control these four parameters. Loading a preset or all-off resets manual override.
 
-## PRESETS – Klänge verwalten
+## PRESETS – patch management
 
 ![PRESETS FACTORY](assets/gui/PRESETS_FACTORY.jpg)
 
-*FACTORY-Preset-Browser; USER über den Bank-Reiter.*
+*FACTORY preset browser; USER via the bank tab.*
 
-32 FACTORY-Klänge sind in der Firmware eingebaut. 128 USER-Slots werden von SD geladen und im PSRAM-Cache gehalten. Ein Browser-Eintrag ist zunächst nur markiert; erst LOAD lädt den Klang. Factory ist schreibgeschützt. Im USER-Bereich kann SAVE das aktive USER-Preset überschreiben; SAVE AS schreibt den aktuellen Klang in den markierten Slot. Überschreiben muss bestätigt werden. SAVE AS allein wählt den Zielslot nicht als aktives Preset; LOAD danach ausführen.
+32 FACTORY sounds are built into firmware. 128 USER slots are loaded from SD and held in a PSRAM cache. A browser entry is initially only highlighted; LOAD recalls it. Factory is read-only. In USER, SAVE overwrites the active USER patch; SAVE AS writes the current sound to the highlighted slot. Confirm overwrites. SAVE AS alone does not make the destination active; use LOAD afterward.
 
 
 
-RENAME ändert einen gespeicherten USER-Namen; COPY übernimmt einen gespeicherten Factory- oder USER-Klang in einen USER-Slot. INIT erzeugt einen temporären Initialklang. Die Namenseingabe unterstützt bis zu 16 ASCII-Zeichen. Nicht gespeicherte Änderungen gehen beim LOAD verloren; gehaltene Noten werden beim Presetwechsel beendet. Ein Preset speichert 64 Planetenparameter, 46 globale Parameter, Live-Einstellungen, Name und aktiven Pfad, aber keine Effekt-Tails oder momentanen XY-Positionen. USER-Bänke sind Referenzen. LAST RECALL speichert nach stabiler Auswahl die zuletzt geladene Position; es ist kein Autosave des Edit-Puffers.
+RENAME changes a stored USER name; COPY transfers a stored factory or USER sound into a USER slot. INIT creates a temporary initial sound. Names support up to 16 ASCII characters. Unsaved edits are lost on LOAD; held notes end on patch changes. A preset stores 64 planet parameters, 46 global parameters, live settings, name and active path, not effect tails or instantaneous XY positions. USER banks are references. LAST RECALL saves the last loaded selection after a stable interval; it is not edit-buffer autosave.
 
-## USB/DIN MIDI und MIDI MAP
+## USB/DIN MIDI and MIDI MAP
 
 ![MIDI MAP](assets/gui/MIDI_MAP.jpg)
 
-*MIDI MAP mit APPLY, LEARN und SAVE.*
+*MIDI MAP with APPLY, LEARN and SAVE.*
 
-Beide Eingänge arbeiten auf MIDI-Kanal 1. Note On/Off, Velocity, 14-bit Pitch Bend und Program Change sind implementiert; Note On Velocity 0 gilt als Note Off. Das USB-MIDI-Interface heißt RTAL ORBITRON. Andere MIDI-Kanäle und USB-Kabelnummern werden ignoriert. USB-MIDI ist Device IN; MIDI OUT/Thru, USB-Host, USB-Audio und externer Clock-Sync sind nicht implementiert.
+Both inputs operate on MIDI channel 1. Note On/Off, velocity, 14-bit pitch bend and program change are implemented; note-on velocity 0 means note-off. The USB MIDI interface is RTAL ORBITRON. Other MIDI channels and USB cable numbers are ignored. USB MIDI is Device IN; MIDI OUT/Thru, USB host, USB audio and external clock sync are not implemented.
 
-| Befehl | Ergebnis |
+| Message | Result |
 |---|---|
 | CC32=0; PC=10 | FACTORY P010 SPIRO PAD |
-| CC32=1; PC=2 | USER U002, falls gespeichert |
+| CC32=1; PC=2 | USER U002 if populated |
 | CC14 | 0–31 A, 32–63 B, 64–95 C, 96–127 D |
-| CC120 / CC123 | Release-basiertes All-Off, keine sofortige Nullausgabe garantiert |
+| CC120 / CC123 | Release-based all-off, instantaneous zero not guaranteed |
 
-MIDI MAP: Zielparameter auswählen, CC und MIN/MAX einstellen und APPLY drücken, oder LEARN aktivieren und den gewünschten Controller bewegen. Doppelte CC-Zuweisungen werden abgelehnt; CC32 und 120–127 bleiben reserviert. CLEAR CC entfernt eine Zuordnung; RESET DEFAULT CCS zweimal betätigen. Erst SAVE speichert die globale Konfiguration als MIDI.OMC. Lernmodus kann bei Seitenwechsel/Presetwechsel beendet werden. Bei Program Change zuerst CC32 senden; GUI-Load und Last Recall ändern die Bank ebenfalls. PC ist nullbasiert; leere Slots werden ignoriert. Die beiliegende MIDI-Referenz enthält alle 29 konfigurierbaren und drei festen CCs.
+MIDI MAP: select the target, set CC and MIN/MAX and press APPLY, or arm LEARN and move the desired controller. Duplicate CC assignments are rejected; CC32 and 120–127 remain reserved. CLEAR CC removes a mapping; press RESET DEFAULT CCS twice. Only SAVE persists the global configuration as MIDI.OMC. Leaving the page or changing patches can cancel learning. Send CC32 before program change; GUI load and last recall also set the bank. PC is zero-based; empty slots are ignored. The accompanying MIDI reference lists all 29 configurable and three fixed CCs.
 
-## Systemarchitektur und Referenzplattform
+## System architecture and reference platform
 
-32.000 Samples/s × 8 ms = 256 Stereo-Frames. Ein I²S-Block enthält acht interne CTL-Blöcke mit je 32 Frames = 1 ms. Der Steuer-Takt aktualisiert Orbit, Pitch, Envelope, Gewichte und Filterkoeffizienten. Audio-Sample-Schleifen interpolieren Zustände über diese 32 Frames. Blockgrenzen koordinieren MIDI-Events, Preset- und Wavetable-Wechsel. Dadurch bleiben rechenintensive Fourier-Operationen, Dateisystemzugriffe und GUI-Zeichnung außerhalb des Audio-Pfades.
+32,000 samples/s × 8 ms = 256 stereo frames. One I²S block contains eight internal CTL blocks of 32 frames = 1 ms each. The control tick updates orbit, pitch, envelopes, weights and filter coefficients. Audio sample loops interpolate state across these 32 frames. Block boundaries coordinate MIDI events and patch/wavetable changes. Expensive Fourier operations, file-system access and GUI drawing stay outside the audio path.
 
-Arduino-IDE 2.3.10, ESP32-Core 3.3.11, Board ESP32S3 Dev Module, CPU 240 MHz, Flash 4 MB, Huge APP, OPI PSRAM. Bibliotheken: Arduino_GFX 1.6.7, TAMC_GT911 1.0.2 und LVGL 8.4.0 (Build-Abhängigkeit). Die vollständige Pinbelegung steht in PINS_JC4827W543.h; der optionale Resetpfad setzt den dokumentierten Board-Aufbau voraus. Schaltpläne werden getrennt bereitgestellt.
+Arduino IDE 2.3.10, ESP32 core 3.3.11, ESP32S3 Dev Module, CPU 240 MHz, flash 4 MB, Huge APP, OPI PSRAM. Libraries: Arduino_GFX 1.6.7, TAMC_GT911 1.0.2 and LVGL 8.4.0 (build dependency). Full pins are in PINS_JC4827W543.h; the optional reset path assumes the documented board wiring. Schematics are supplied separately.
 
-Entpacke das Firmwarearchiv vollständig, öffne die INO im gleichnamigen Sketch-Ordner, kompiliere und übertrage sie. Für USB-MIDI USB-OTG (TinyUSB) und die bestätigte automatische CDC-On-Boot-Konfiguration (Enabled) verwenden; MSC/DFU deaktiviert. Bei funktionierendem MIDI nicht auf den ungetesteten optionalen manuellen USB-Start wechseln. SD vor dem Einschalten einsetzen. Abhörlautstärke zunächst niedrig einstellen.
+Extract the complete firmware archive, open the INO in its matching sketch folder, build and upload. For USB MIDI use USB-OTG (TinyUSB) and the confirmed automatic CDC-on-boot configuration (Enabled); disable MSC/DFU. If MIDI works, do not switch to the unverified optional manual USB start. Insert the SD card before powering up. Start with low monitoring volume.
 
 ![Dual-core architecture](assets/analysis/Dual_Core_Architecture.png)
 
-## Entwicklungsarbeiten und Release-Historie
+## Development work and release history
 
-Die Quellbasis ist der Snapshot v0.3.2, Commit 08742a4198f99e2db2846b00b70ed6808239c447. ORBITRON übernimmt den Fixed-Point-Klangkern, die vier Ecken, Generatorrelationen, Pfade, Hüllkurven, Filter, Effekte und integrierte Factory-Patches. Die Entwicklungsleistung besteht nicht darin, diese Algorithmen neu zu beanspruchen, sondern sie in einer eigenständigen, ressourcenbegrenzten Echtzeitplattform zu integrieren und zu erweitern.
+The source baseline is v0.3.2, commit 08742a4198f99e2db2846b00b70ed6808239c447. ORBITRON inherits the fixed-point synthesis core, four corners, generator relationships, paths, envelopes, filters, effects and built-in factory patches. The development contribution is not to claim these algorithms anew, but to integrate and extend them on a standalone resource-constrained real-time platform.
 
-| Stufe | RealTimeAudioLab-Beitrag |
+| Stage | RealTimeAudioLab contribution |
 |---|---|
-| V0.1A | Portierung, I²S, 32 kHz, Fixed-Point-Profiling und Effizienzschritte. |
-| V0.3A–C | Universe-Grafik, Partikel, Waveform-Snapshots, Delta-Transfer, SRAM-Optimierung. |
-| V0.4A | Planet-/Generator-Editor und Parameter-Mailbox. |
-| V0.5A | USER-Wavetables, Spektraleditor, Import, Morph, SD-Format. |
-| V0.6A / V0.7A | Orbit Designer/Recorder, Live XY, Besitz- und Rückkehrlogik. |
-| V0.8A FIX1 | MIDI-Mapping, Learn, AMP ENV, CC14-Auswahlanzeige. |
-| V0.9A–FIX3 | 128 USER-Slots, Last Recall, SD-Retry/Index, frühe Tankreservierung, Realtime Guard. |
-| V0.9B | Stabilitätsaudit, TMP-Recovery, USB-Branding und Release Mode. |
-| V0.9C FIX1 | USB-Paket-/Raw-CIN-F-Decoder, Program-Change-Diagnose; Fehlerbehebung bestätigt. |
-| V1.0.0 | Versions-/Lizenzpaket, DEBUG=0; 37/38 Produktionsdateien unverändert. |
+| V0.1A | Port, I²S, 32 kHz, fixed-point profiling and efficiency work. |
+| V0.3A–C | Universe graphics, particles, waveform snapshots, delta transfers, SRAM optimization. |
+| V0.4A | Planet/generator editor and parameter mailbox. |
+| V0.5A | USER wavetables, spectral editor, import, morph, SD format. |
+| V0.6A / V0.7A | Orbit designer/recorder, live XY, ownership and return logic. |
+| V0.8A FIX1 | MIDI mapping, learn, AMP ENV, CC14 selection indicator. |
+| V0.9A–FIX3 | 128 USER slots, last recall, SD retry/index, early tank reservation, realtime guard. |
+| V0.9B | Stability audit, TMP recovery, USB branding and release mode. |
+| V0.9C FIX1 | USB packet/raw CIN F decoder, program-change diagnostics; fix confirmed. |
+| V1.0.0 | Version/license package, DEBUG=0; 37/38 production files unchanged. |
 
 
 
-## Gemessene Performance und Validierung
+## Measured performance and validation
 
-Alle Tabellenwerte in µs; FIX2 ist der Kontrolltest vom 08.12.2026 (ein Miss). FIX3: 12/12 bestanden, 0 Misses, 7.439 µs Spitze, 7,01 % Reserve. Mittlere Spitzenzeit 7.035 statt 7.450 µs (−5,56 %). Manuell P014 AUTO: 7.839 µs, nur 2,01 % Reserve, keine beobachteten Misses. HQ 16,31 statt 19,83 FPS; AUTO 16,72 statt 18,55 FPS. Gültige Waveform bis 12,74 s im Benchmark bzw. 17,37 s beim Spielen nicht erneuert; Anwender akzeptierte die Darstellung. Verbesserte Spitzenwerte stützen die Schutzstrategie, belegen aber keinen einzelnen kausalen PSRAM-Konflikt.
+All table values in µs; FIX2 is the retest of 8 Dec 2026 (one miss). FIX3: 12/12 passed, 0 misses, 7,439 µs peak, 7.01% headroom. Mean peak 7,035 vs 7,450 µs (−5.56%). Manual P014 AUTO: 7,839 µs, only 2.01% headroom, no observed misses. HQ 16.31 vs 19.83 FPS; AUTO 16.72 vs 18.55 FPS. Valid waveform stale up to 12.74 s during benchmark and 17.37 s in manual playing; user accepted the display. Improved peaks support the guard strategy, but do not establish any individual causal PSRAM conflict.
 
-V1.0.0 native Regression gegen V0.9C FIX1: 4.096 FX-, 5.120 Factory-, 5.120 USER-Blöcke je Version, identische PCM-Prüfsummen; 320-Block-MIDI-Vergleiche für reguläre/raw USB und Debug-Modi identisch. 4.096 PC-Decoderfälle je Debugkonfiguration, 160 befüllte PC-Slots, 4.608 MIDI-Endpunkte, 99 CRC-Fehlerfälle. Nachweis: firmware/…/tests/HOST_V1_0_0_VALIDATION.txt. Tests simulieren Hardware; keine neue ESP32-Zielkompilierung oder Final-Hardwareabnahme.
+V1.0.0 native regression against V0.9C FIX1: 4,096 FX, 5,120 factory, 5,120 USER blocks per version, identical PCM hashes; 320-block MIDI comparisons for parsed/raw USB and debug modes match. 4,096 PC decoder cases per debug configuration, 160 populated PC slots, 4,608 MIDI endpoints, 99 CRC error cases. Evidence: firmware/…/tests/HOST_V1_0_0_VALIDATION.txt. Tests simulate hardware; no new ESP32 target build or final hardware acceptance.
 
 ![Hardware benchmark peaks](assets/analysis/Benchmark_Peaks.png)
 
 [Benchmark data & original log excerpts](docs/validation/README.md)
 
-Das Release verwendet `ORB_SERIAL_DEBUG=0`; für `h` und `j` auf `1` setzen. Die separate Hardwareabnahme des Final-Release-Modes steht noch aus. Grenzen: 4 Stimmen, keine harte Deadline-Garantie, kein externer Clock-Sync, kein USB/DIN-Ausgang, keine vollständige FAT-Stromausfallgarantie, kein Runtime-Remount. CC120/123 sind releasebasiert; der interne 64er Note-Event-Ring kann bei extremen Bursts Daten verlieren, ohne dass alle Drops im äußeren Zähler erscheinen. Final-Paket mit DEBUG=0 muss auf Zielhardware geprüft werden. Keine neuen Performanceversprechen. Lizenz GNU GPL v3.0; Originalvermerke separat. Quellstand und Nachweise siehe release/SHA256SUMS.txt und Firmwaretests.
+The release uses `ORB_SERIAL_DEBUG=0`; set it to `1` for `h` and `j`. The separately compiled final hardware release mode remains unverified. Limits: 4 voices, no hard deadline guarantee, no external clock sync, no USB/DIN output, no full FAT power-loss guarantee, no runtime remount. CC120/123 are release-based; the inner 64-entry note-event ring can lose events during extreme bursts without all drops appearing in outer counters. Final package with DEBUG=0 needs target hardware verification. No new performance promises. GNU GPL v3.0; original notices are separate. See release/SHA256SUMS.txt and firmware tests for source state and evidence.
 
-## Lizenz und Danksagung
+## License and acknowledgment
 
-Ein besonderer Dank gilt genkigenki (M. Geisler, makkuro) für die Veröffentlichung von Vector37 unter der GNU General Public License v3.0. Seine Arbeit bildet die Grundlage der Klangerzeugung. RealTimeAudioLab hat die eigenständige Hardwareintegration, Touch-Bedienung, Echtzeitoptimierung, Wavetable-Werkzeuge, MIDI-Anbindung und SD-Verwaltung darauf aufgebaut. Die ursprünglichen Urheber- und Lizenzvermerke bleiben erhalten.
+Special thanks to genkigenki (M. Geisler, makkuro) for releasing Vector37 under the GNU General Public License v3.0. His work provides the synthesis foundation. RealTimeAudioLab built the standalone hardware integration, touch workflow, real-time optimization, wavetable tools, MIDI integration and SD management on that foundation. Original copyright and license notices are preserved.
 
 [Vector37 upstream](https://github.com/genkigenki/Vector37) · [LICENSE](LICENSE) · [CREDITS](CREDITS.md) · [Original notices](LICENSE_NOTICES/) · [Font license](FONT_LICENSE.txt).
 
-Keine Zugehörigkeit oder Empfehlung durch den ursprünglichen Autor wird behauptet. Die ursprünglichen Hinweise bleiben unverändert erhalten.
+No affiliation or endorsement implied. Separate original notices remain intact.
