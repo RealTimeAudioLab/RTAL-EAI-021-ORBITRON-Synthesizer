@@ -1,0 +1,34 @@
+Hardware reference V0.9B USB NAME FIX
+Source: Eingefügter Text(20261208-142750).txt
+Selected original lines; no new final hardware measurements.
+
+148: PRESETS: last recall saved id=34 ms=1166
+182: PRESETS: last recall saved id=0 ms=1164
+231: PRESETS: save U000 ok=1 ms=1498
+364: BOOT BOARD ms=1049
+365: MIDI MAP: SD loaded
+366: BOOT MIDI ms=29
+372: TANK RESERVE phase=EARLY_TANK pending=28672 result=OK available=1
+379: BOOT WT ms=140
+381: BOOT USER ms=227
+382: BOOT LAST ms=29
+383: BOOT STORAGE total_ms=396
+384: PRESETS boot cache=1 bytes=96768 user=2 WT files=0 last=0
+388: TANK FINAL result=OK variant=3
+390: USB MIDI=STARTED device=ESP32S3_DEV manufacturer=Espressif Systems interface=RTAL ORBITRON branding=CORE_ALREADY_STARTED manual_cdc=0 mounted=1
+398: MEM POST_TANK internal=32416 largest=18420 min_internal=27436 psram=7509836 min_psram=7507908 dma=24656 dma_largest=18420
+400: BOOT READY total_ms=3120 splash_ms=2041
+437: PRESETS: last recall saved id=32 ms=1164
+441: BOOT BOARD ms=1049
+442: MIDI MAP: SD loaded
+443: BOOT MIDI ms=29
+449: TANK RESERVE phase=EARLY_TANK pending=28672 result=OK available=1
+456: BOOT WT ms=140
+458: BOOT USER ms=227
+459: BOOT LAST ms=28
+460: BOOT STORAGE total_ms=396
+461: PRESETS boot cache=1 bytes=96768 user=2 WT files=0 last=32
+465: TANK FINAL result=OK variant=3
+467: USB MIDI=STARTED device=ESP32S3_DEV manufacturer=Espressif Systems interface=RTAL ORBITRON branding=CORE_ALREADY_STARTED manual_cdc=0 mounted=1
+475: MEM POST_TANK internal=32372 largest=18420 min_internal=27416 psram=7509836 min_psram=7507908 dma=24612 dma_largest=18420
+477: BOOT READY total_ms=3121 splash_ms=2042

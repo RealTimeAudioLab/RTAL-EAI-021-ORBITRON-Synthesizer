@@ -1,0 +1,5 @@
+# ORBITRON · Reference validation evidence
+
+`Benchmark_Prewrite.csv` contains the six 12-run reference benchmark summaries transcribed from the recorded hardware logs. Individual text excerpts preserve the original BENCH lines and source line numbers. `USB_NAME_FIX_Boot_Storage_20261208.txt` contains selected startup and storage events. These are development-stage measurements, not V1.0.0 final-board measurements. Final firmware host-test output and identity report are in the firmware package `tests/`. The full native runner compares with the exact V0.9C FIX1 archive (SHA256 454ace359b7054759b7855c933f340f296122c0e6f5e3d798225bd181e9aef06); that historical comparison archive is not included in this repository package.
+
+The benchmark runs six presets twice (HQ/AUTO), four voices, 125 warmup + 2,000 measured audio blocks per run. Maximum prewrite duration is compared against 8,000 µs. Counter totals and warmup results must be interpreted using original logs; only summary records are reproduced here.

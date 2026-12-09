@@ -1,0 +1,33 @@
+﻿CC;Bereich;Parameter;MIDI_MIN;MIDI_MAX;Typ
+7;MASTER;VOLUME;0;127;Konfigurierbar
+14;PLANET SELECT;PLANET A–D;0;127;Konfigurierbar
+20;GEN / MIX;GEN 1;0;127;Konfigurierbar
+22;GEN / MIX;TUNE 1;4;105;Konfigurierbar
+23;GEN / MIX;BLEND;0;127;Konfigurierbar
+24;GEN / MIX;GEN 2;0;127;Konfigurierbar
+26;GEN / MIX;TUNE 2;4;105;Konfigurierbar
+27;GEN / MIX;MODE;0;127;Konfigurierbar
+28;LIVE VECTOR;VECTOR X;0;127;Konfigurierbar
+29;LIVE VECTOR;LIVE GATE;0;127;Konfigurierbar
+30;GEN / MIX;LEVEL;0;127;Konfigurierbar
+31;GEN / MIX;MUTE;0;127;Konfigurierbar
+32;SYSTEM;BANK SELECT (0 FACTORY / 1 USER);0;1;Fest
+52;LIVE VECTOR;VECTOR Y;0;127;Konfigurierbar
+75;AMP ENV;SUSTAIN;0;127;Konfigurierbar
+76;AMP ENV;RELEASE;0;127;Konfigurierbar
+77;FILTER / WT;WT POS 2;0;127;Konfigurierbar
+78;FILTER / WT;WT ORBIT 2;0;127;Konfigurierbar
+86;FILTER / WT;TRACK;0;127;Konfigurierbar
+89;FILTER / WT;WT POS 1;0;127;Konfigurierbar
+90;FILTER / WT;WT ORBIT 1;0;127;Konfigurierbar
+102;FILTER / WT;CUTOFF;0;127;Konfigurierbar
+103;FILTER / WT;RESO;0;127;Konfigurierbar
+105;FILTER / WT;FILTER;0;127;Konfigurierbar
+109;O ENV;O ATTACK;0;127;Konfigurierbar
+110;O ENV;O DECAY;0;127;Konfigurierbar
+111;O ENV;O SUSTAIN;0;127;Konfigurierbar
+112;O ENV;O RELEASE;0;127;Konfigurierbar
+118;AMP ENV;ATTACK;0;127;Konfigurierbar
+119;AMP ENV;DECAY;0;127;Konfigurierbar
+120;SYSTEM;ALL SOUND OFF;0;127;Fest
+123;SYSTEM;ALL NOTES OFF;0;127;Fest
