@@ -10,7 +10,6 @@
 
 **Four planets. Eight generators per voice. An evolving sound space.** ORBITRON combines orbital vector synthesis with a standalone touch interface, editable wavetables, path recording, MIDI control and SD persistence. It is an independent GPLv3 adaptation with extensive hardware and real-time engineering.
 
-[Documentation and media revision](MEDIA_REVISION.md)
 
 ## Downloads and documentation
 
